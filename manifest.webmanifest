@@ -1,0 +1,17 @@
+{
+  "name": "就活 企業管理",
+  "short_name": "就活管理",
+  "description": "締切、提出状況、マイページ情報を管理するローカルアプリ",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#eef2f5",
+  "theme_color": "#15304b",
+  "icons": [
+    {
+      "src": "app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
